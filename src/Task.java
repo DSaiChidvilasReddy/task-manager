@@ -27,6 +27,6 @@ public class Task implements Serializable {
 
     @Override
     public String toString() {
-        return (completed ? "[X] " : "[ ] ") + title + " (Due: " + dueDate + ")";
+        return (completed ? "[X] " : "[ ] ") +"title: "+ title + "\n"+"Description: "+description+"\n"+" (Due: " + dueDate + ")";
     }
 }
