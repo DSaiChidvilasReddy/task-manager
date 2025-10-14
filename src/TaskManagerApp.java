@@ -8,7 +8,6 @@ public class TaskManagerApp {
         Scanner scanner = new Scanner(System.in);
         TaskManager manager = new TaskManager();
 
-        // Try to load tasks from file
         try {
             manager.loadTasks(FILENAME);
             System.out.println("Tasks loaded successfully.");
